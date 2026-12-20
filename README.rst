@@ -1,8 +1,14 @@
 The database for 11-tetrahedra census of orientable cusped hyperbolic 3-manifolds
 =================================================================================
 
+  HEADSUP: The manifold o11_163563 in prior versions was found to be duplicate
+  with o10_070282 and has been removed since ver. 2.0.0. The duplication was caused by a typo
+  in the deduplication code and does not affect the validity of the rest of the census. 
+  However, as o11_163563 was removed, the names after o11_163563 in prior versions were moved 
+  one step forward in ver. 2.0.0 and forward, for example o11_163564 in prior versions is now o11_163563 in ver. 2.0.0 and forward. 
+
 This repository stores the manifold database of a complete census of
-all 505352 orientable cusped hyperbolic 3-manifolds whose minimal ideal triangulations consist of 11 tetrahedra, 
+all 505351 orientable cusped hyperbolic 3-manifolds whose minimal ideal triangulations consist of 11 tetrahedra, 
 and includes the source code for the Python module :code:`snappy_11_tets` which packages them up for use in SnapPy.
 
 The orientable cusped census of 10 tetrahedra has been merged into :code:`snappy_manifolds` in its recent release of version 1.4, and now comes with SnapPy version 3.3 automatically, see `SnapPy's News page <https://snappy.computop.org/news.html>`_ for details.
