@@ -5,7 +5,7 @@ The database for 11-tetrahedra census of orientable cusped hyperbolic 3-manifold
   with o10_070282 and has been removed since ver. 2.0.0. The duplication was caused by a typo
   in the deduplication code and does not affect the validity of the rest of the census. 
   However, as o11_163563 was removed, the names after o11_163563 in prior versions were moved 
-  one step forward in ver. 2.0.0 and forward, for example o11_163564 in prior versions is now o11_163563 in ver. 2.0.0 and forward. 
+  one step forward after ver. 2.0.0, for example o11_163564 in prior versions is now o11_163563 since ver. 2.0.0. 
 
 This repository stores the manifold database of a complete census of
 all 505351 orientable cusped hyperbolic 3-manifolds whose minimal ideal triangulations consist of 11 tetrahedra, 
