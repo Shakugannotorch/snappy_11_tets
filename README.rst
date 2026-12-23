@@ -51,8 +51,8 @@ For example::
 The iterator for all manifolds in this module, along with those in :code:`snappy_manifolds`, is :code:`snappy.OrientableCuspedCensus`. 
 For example::
 
-  >>> len(snappy.OrientableCuspedCensus)
-  717993
+  >>> len(snappy.OrientableCuspedCensus(tets=11))
+  505351
 
   >>> for M in snappy.OrientableCuspedCensus[-9:-6]: print(M, M.volume()) 
   o11_505343(0,0) 11.0017490870299
